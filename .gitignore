@@ -1,0 +1,22 @@
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+
+# Local temp, logs & caches
+*.log
+*.tmp
+*.bak
+*.swp
+*~
+tmp/
+.cache/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.env
+.env
+.env
